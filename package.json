@@ -12,7 +12,7 @@
   "author": "azaverc@amazon.com",
   "license": "Apache-2.0",
   "dependencies": {
-    "@aws-sdk/client-lex-models-v2": "^3.427.0",
+    "@aws-sdk/client-lex-models-v2": "^3.1004.0",
     "ora": "^7.0.1"
   },
   "devDependencies": {
